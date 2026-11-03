@@ -1,7 +1,7 @@
 # Welcome to the **ConocoPhillipsAIDay** wiki!
 
 * A fictional training story grounded in the workbook. **ConocoPhillips_Copilot_Demo.xlsx**
-* Dialogue and collaboration are imagined; figures and evidence issues come from the supplied data. 
+* Dialogue and collaboration are imagined; figures and evidence issues come from the synthetic data. 
 * No approvals or operational outcomes are assumed.
 
 There are five sections: (Menu on the right  **-->**)
