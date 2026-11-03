@@ -3,3 +3,23 @@ Welcome to the **ConocoPhillipsAIDay** wiki!
 * A fictional training story grounded in the workbook. xxxxxx.xlsx
 * Dialogue and collaboration are imagined; figures and evidence issues come from the supplied data. 
 * No approvals or operational outcomes are assumed.
+
+There are five sections:
+
+1. Before the Shutdown: Three People, One Evidence Trail
+2. Asset Integrity Exercise
+3. Finance Simulation Exercise
+4. Supply Chain Simulation Exercise
+5. Cross‐functional Review
+
+Each section deals with a different aspect of the narrative.
+
+Complete 1, then choose between 2, 3, or 4 then complete 5. Then try with your own content and prompts.
+
+Alternatively complete 1, 2,3, 4, and 5 for more practise.
+
+
+
+
+
+
