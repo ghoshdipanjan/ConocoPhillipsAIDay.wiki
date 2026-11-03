@@ -6,11 +6,11 @@ Welcome to the **ConocoPhillipsAIDay** wiki!
 
 There are five sections:
 
-1. Before the Shutdown: Three People, One Evidence Trail
-2. Asset Integrity Exercise
-3. Finance Simulation Exercise
-4. Supply Chain Simulation Exercise
-5. Cross‐functional Review
+1. **Before the Shutdown: Three People, One Evidence Trail**
+2. **Asset Integrity Exercise**
+3. **Finance Simulation Exercise**
+4. **Supply Chain Simulation Exercise**
+5. **Cross‐functional Review**
 
 Each section deals with a different aspect of the narrative.
 
