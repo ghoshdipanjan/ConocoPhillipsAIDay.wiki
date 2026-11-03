@@ -14,7 +14,7 @@ There are five sections: (Menu on the right  **-->**)
 
 Each section deals with a different aspect of the narrative.
 
-Complete 1, then choose between 2, 3, or 4 then complete 5. Then try with your own content and prompts.
+Complete 1, then choose between 2, 3, or 4 then complete 5. **Then try with your own content and prompts.**
 
 Alternatively complete 1, 2, 3, 4 and 5 for more practise.
 
