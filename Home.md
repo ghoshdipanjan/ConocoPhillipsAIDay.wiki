@@ -4,7 +4,7 @@ Welcome to the **ConocoPhillipsAIDay** wiki!
 * Dialogue and collaboration are imagined; figures and evidence issues come from the supplied data. 
 * No approvals or operational outcomes are assumed.
 
-There are five sections:
+There are five sections: (Menu on the right  **-->**)
 
 1. **Before the Shutdown: Three People, One Evidence Trail**
 2. **Asset Integrity Exercise**
