@@ -1,4 +1,4 @@
-# Welcome to the **ConocoPhillipsAIDay** wiki!
+# Welcome to the **ConocoPhillips AI Day** wiki!
 
 * A fictional training story grounded in the workbook. **ConocoPhillips_Copilot_Demo.xlsx**
 * Dialogue and collaboration are imagined; figures and evidence issues come from the synthetic data. 
