@@ -4,7 +4,7 @@
 * Dialogue and collaboration are imagined; figures and evidence issues come from the synthetic data. 
 * No approvals or operational outcomes are assumed.
 
-There are five sections: (Menu on the right  **-->**)
+There are five sections: (Menu on the right  **→**)
 
 1. **Before the Shutdown: Three People, One Evidence Trail**
 2. **Asset Integrity Exercise**
