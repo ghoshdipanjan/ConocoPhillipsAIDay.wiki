@@ -3,7 +3,7 @@ Jordan in **Finance** is preparing the FY28 budget briefing.
 The proposal looks encouraging: AUD 4,486,866, down AUD 84,688 from the FY27 forecast across all 40 budget lines.
 
 But Jordan knows that an attractive total can conceal an unfinished decision.
-He asks Copilot to compare Finance Budget with Business Context & Evidence, distinguishing confirmed changes from assumptions.
+He asks Copilot to compare **Finance Budget** with **Business Context & Evidence**, distinguishing confirmed changes from assumptions.
 The budget bridge tells a clear story:
 
 | Driver | Change versus FY27 forecast |
