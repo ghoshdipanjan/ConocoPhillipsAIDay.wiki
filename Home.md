@@ -12,7 +12,7 @@ There are five sections: (Menu on the right  **-->**)
 4. **Supply Chain Simulation Exercise**
 5. **Cross‐functional Review**
 
-Each section deals with a different aspect of the narrative.
+Each section deals with a different aspect of the narrative, but all follow the **Chat → Excel → Word → PowerPoint → Outlook**.
 
 Complete 1, then choose between 2, 3, or 4 then complete 5. **Then try with your own content and prompts.**
 
