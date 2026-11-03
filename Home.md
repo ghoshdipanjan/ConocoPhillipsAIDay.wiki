@@ -18,8 +18,6 @@ Complete 1, then choose between 2, 3, or 4 then complete 5. Then try with your o
 
 Alternatively complete 1, 2, 3, 4 and 5 for more practise.
 
+**PLEASE NOTE: The file has multiple worksheets which pertain to the different scenarios.**
 
-
-
-
-
+<img width="1043" height="472" alt="Tabs" src="https://github.com/user-attachments/assets/99cb9cfb-784e-46c7-90f8-9e607d020d5d" />
