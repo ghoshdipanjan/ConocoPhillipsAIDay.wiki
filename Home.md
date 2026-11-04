@@ -6,7 +6,7 @@
 
 There are five sections: (Menu on the right  **→**)
 
-1. **Before the Shutdown: Three People, One Evidence Trail**
+1. **Three business scenarios. One connected Copilot workflow.**
 2. **Asset Integrity Exercise**
 3. **Finance Simulation Exercise**
 4. **Supply Chain Simulation Exercise**
